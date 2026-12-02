@@ -1,4 +1,8 @@
-import speech_recognition as sr
+try:
+    import speech_recognition as sr
+except ImportError:
+    sr = None
+
 
 def listen_and_recognize():
     """
@@ -6,6 +10,9 @@ def listen_and_recognize():
     Returns:
         tuple: (success (bool), transcript/error_message (str))
     """
+    if sr is None:
+        return False, "SpeechRecognition is not installed in this environment."
+
     r = sr.Recognizer()
     try:
         with sr.Microphone() as source:

@@ -1,0 +1,3 @@
+# Local-only dependencies (includes PyAudio for local Windows microphone capture)
+-r requirements.txt
+PyAudio

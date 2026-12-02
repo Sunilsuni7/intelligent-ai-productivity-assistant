@@ -15,7 +15,6 @@ google-genai
 pytest
 httpx
 SpeechRecognition
-PyAudio
 pyttsx3
 psutil
 python-multipart
