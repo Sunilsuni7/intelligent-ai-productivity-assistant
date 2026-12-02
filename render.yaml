@@ -2,7 +2,7 @@ services:
   - type: web
     name: assistantos-backend
     runtime: python
-    plan: starter
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: python -m alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/health
@@ -22,4 +22,4 @@ services:
 
 databases:
   - name: assistantos-db
-    plan: starter
+    plan: free
