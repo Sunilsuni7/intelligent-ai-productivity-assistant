@@ -1,0 +1,40 @@
+# Environments & Secrets (never commit real secrets)
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+.venv/
+venv/
+env/
+ENV/
+
+# Databases, Backups & Uploads
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.bak
+uploads/
+data/
+
+# Logs & Artifacts
+*.log
+screenshots/
+scratch/
+
+# Python cache & tests
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+htmlcov/
+.coverage
+.tox/
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
